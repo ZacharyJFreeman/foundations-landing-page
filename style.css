@@ -1,12 +1,181 @@
-* {
-  border: 2px solid red;
+@import url('https://googleapis.com');
+
+/* * {
+    border: 2px solid red;
+} */
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    background-color: rgb(0, 58, 108);
 }
 
-.roboto-<uniquifier> {
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
+body {
+    display: flex;
+    background-color: rgb(0, 58, 108);
+}
+
+.margin {
+    flex: 1 100 30%;
+}
+
+.centre-column {
+    flex: 6 1 70%;
+}
+
+.header {
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+    color: white;
+    gap: 50px;
+    align-items: baseline;
+    margin-bottom: 50px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+li {
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+.header-logo {
+    margin-right: auto;
+
+}
+
+.header-list {
+    font-size: 10px;
+}
+
+.content-first {
+    color: white;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.first-left {
+    flex: 1 1 50%;
+}
+
+.first-main-text {
+    margin: 0px;
+}
+
+.first-info-text {
+    font-size: smaller;
+    color: rgb(232, 232, 232);
+    font-size: 10px;
+}
+
+.first-signup-button {
+    background-color: rgb(0, 145, 202);
+    color: white;
+    border-radius: 4px;
+    border: 0px solid #ffffff;
+    padding: 4px 20px;
+    font-size: 10px;
+}
+
+.first-right {
+    flex: 1 1 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(117, 117, 117);
+}
+
+.first-image {
+}
+
+.content-second {
+    background-color: white;
+}
+
+.second-title {
+
+}
+
+.second-cards {
+
+}
+
+.second-card-image {
+
+}
+
+.second-card-text {
+
+}
+
+.second-card-image {
+
+}
+
+.second-card-text {
+
+}
+
+.second-card-image {
+
+}
+
+.second-card-text {
+
+}
+
+.second-card-image {
+
+}
+
+.second-card-text {
+
+}
+
+.content-third {
+    background-color: rgb(228, 228, 228);
+}
+
+.third-quote-text {
+
+}
+
+.third-quote-author {
+
+}
+
+.content-fourth {
+    background-color: white;
+}
+
+.fourth-left {
+    background-color: rgb(0, 145, 202);
+    color: white;
+}
+
+.fourth-title {
+
+}
+
+.fourth-text {
+
+}
+
+.fourth-right {
+    background-color: rgb(0, 145, 202);
+    border-radius: 4px;
+    border: 1px solid #ffffff;
+    padding: 2px 20px;
+}
+
+.footer {
+
+}
+
+.footer-text {
+
 }
