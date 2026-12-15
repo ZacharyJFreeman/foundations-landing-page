@@ -6,9 +6,6 @@ body {
     font-family: 'Roboto', sans-serif;
     display: flex;
     background-color: rgb(0, 58, 108);
-}
-
-body {
     display: flex;
     background-color: rgb(0, 58, 108);
     margin: 0px;
@@ -44,11 +41,13 @@ li {
 }
 .header-logo {
     margin-right: auto;
-
+    font-size: 24px;
+    color: #F9FAF8;
 }
 
 .header-list {
-    font-size: 10px;
+    font-size: 18px;
+    Color: #E5E7EB;
 }
 
 .content-first {
@@ -63,16 +62,18 @@ li {
 
 .first-main-text {
     margin: 0px;
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
 }
 
 .first-info-text {
-    font-size: smaller;
-    color: rgb(232, 232, 232);
-    font-size: 10px;
+    font-size: 18px;
+    Color: #E5E7EB;
 }
 
 .first-signup-button {
-    background-color: rgb(0, 145, 202);
+    background-color: #3882F6;
     color: white;
     border-radius: 4px;
     border: 0px solid #ffffff;
@@ -101,7 +102,9 @@ li {
 }
 
 .second-title {
-    color: rgb(0, 58, 108);
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 900;
 }
 
 .second-cards-container {
@@ -117,9 +120,9 @@ li {
 }
 
 .second-card-image{
-    color: rgb(0, 145, 202);
+    color: #3882F6;
     border-radius: 8px;
-    border: 2px solid rgb(0, 145, 202);
+    border: 2px solid #3882F6;
     width: 60px;
     height: 60px;
     font-size: 10px;
@@ -132,14 +135,17 @@ li {
 }
 
 .content-third {
-    background-color: rgb(228, 228, 228);
+    background-color: #E5E7EB;
     display: flex;
     padding: 40px 0px;
 }
 
 .third-quote-text {
     font-weight: 200;
-    font-size: 12px;
+    font-size: 36;
+    color: #1F2937;
+    font-weight: 300;
+
 }
 
 .third-column-middle {
@@ -163,7 +169,7 @@ li {
 }
 
 .content-fourth-container {
-    background-color: rgb(0, 145, 202);
+    background-color: #3882F6;
     border-radius: 8px;
     display: flex;
 }
@@ -193,7 +199,7 @@ li {
 
 .fourth-button {
     color: white;
-    background-color: rgb(0, 145, 202);
+    background-color: #3882F6;
     border-radius: 4px;
     border: 1px solid #ffffff;
     padding: 2px 20px;
